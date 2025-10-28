@@ -1,5 +1,6 @@
 # geometry.py
-
+import math
+import ej3a2_math_package.arithmetic as arithm
 
 def square_area(side_length: float) -> float:
     """
@@ -11,9 +12,7 @@ def square_area(side_length: float) -> float:
     Returns:
     - float: the area of the square.
     """
-    # Write here your code
-    pass
-
+    return side_length * side_length
 
 def rectangle_area(base_length: float, height: float) -> float:
     """
@@ -26,9 +25,7 @@ def rectangle_area(base_length: float, height: float) -> float:
     Returns:
     - float: the area of the rectangle.
     """
-    # Write here your code
-    pass
-
+    return base_length * height
 
 def triangle_area(base_length: float, height: float) -> float:
     """
@@ -41,8 +38,9 @@ def triangle_area(base_length: float, height: float) -> float:
     Returns:
     - float: the area of the triangle.
     """
-    # Write here your code
-    pass
+    # round result to 2 decimal places including zeroes
+    #return "{:.1f}".format((base_length * height) / 2)
+    return round((base_length * height) / 2,1)
 
 
 def circle_area(radius: float) -> float:
@@ -55,5 +53,6 @@ def circle_area(radius: float) -> float:
     Returns:
     - float: the area of the circle
     """
-    # Write here your code
-    pass
+    # round result to 2 decimal places including zeroes
+    #return "{:.2f}".format(arithm.power(radius, 2) * math.pi)
+    return round(arithm.power(radius, 2) * math.pi,2)
